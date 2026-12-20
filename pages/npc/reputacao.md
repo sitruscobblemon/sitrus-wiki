@@ -49,9 +49,11 @@ Todo dia você pode pegar **missões** com ela: **berries** e **outros tipos de 
 
 ## Lily — a pesquisadora
 
-A **Lily** e o **Rotom** usam o mesmo sistema de reputação, ligado ao **Poké Safari**.
+A **Lily** e o **Rotom** cuidam de **toda a parte tecnológica** do [CobbleSafari](../cobblesafari/README.md).
 
-Suba reputação com ela para desbloquear e baratear os itens da loja da pesquisadora, no circuito do Safari.
+Na história inicial ela entrega **uma vez**: **Rotom Phone (com Rotom) + 1 Safari Ticket**. Depois vende Rotom Phone e Rotom Earpiece (já com Rotom), App Discs, Skin Discs, Tinkagear, Tinkhammer, tickets e blocos tecnológicos. As missões dela dão **Safari Ticket** e **Dungeon Ticket**.
+
+O Rotom Phone no Sitrus tem o contato exclusivo da **Ansha** (uma mensagem por dia, com presentes).
 
 <figure><img src="../.gitbook/assets/npc/lily-rotom.png" alt="Lily e Rotom no laboratório"><figcaption>Lily e Rotom</figcaption></figure>
 
@@ -59,9 +61,11 @@ Suba reputação com ela para desbloquear e baratear os itens da loja da pesquis
 
 ## Ansha e o Hoopa
 
-A **Ansha** e o **Hoopa** também usam reputação, com foco nos **Ultra Portais**.
+A **Ansha** e o **Hoopa** cuidam dos **Ultra Portais** e dos itens de portal. Guia: [Portais de Hoopa e Ultra Espaço](../cobblesafari/portais.md).
 
-Os Ultra Portais são locais para **explorar**. Neles você encontra **itens raros** e **Pokémon ainda mais raros**. A reputação com a Ansha libera e dá desconto na loja ligada a esse conteúdo.
+A loja dela tem **Donuts** (incluindo Donuts Surpresa), **manteigas**, **Extra-Powder**, **berries**, trocas de **esferas** e a **missão especial do Hoopa** (Hoopa Nv.25, 0 IVs, sem trade e sem breed).
+
+**Não** vende: itens tecnológicos, Rotom Phone, tickets, Mega Pedras, cura. **Não** tem Hotel Z.
 
 <figure><img src="../.gitbook/assets/npc/ansha-hoopa.jpg" alt="Ansha e Hoopa"><figcaption>Ansha e Hoopa</figcaption></figure>
 
@@ -69,9 +73,16 @@ Os Ultra Portais são locais para **explorar**. Neles você encontra **itens rar
 
 ## Ruan — o arqueólogo
 
-O **Ruan** cuida das **escavações** encontradas nos **Ultra Portais**. Na banca dele você **compra e vende fósseis**.
+O **Ruan** tem **6 níveis** de reputação (0 a 5), no mesmo estilo da Mel. Loja em **4 abas**:
 
-A reputação com o Ruan segue a mesma lógica: recompensas, desconto e mais itens na loja conforme você avança. Veja também [Fósseis e Restauração](../cobblemon-and-guias/fosseis.md).
+| Aba | Conteúdo |
+| --- | --- |
+| **Fósseis** | 15 clássicos + **Fóssil Aleatório** a partir do nível 3. Sem Tumblestone. Sem fósseis de HA / IV max / shiny / perfect. |
+| **Base secreta e itens** | PCs, bandeiras, estátuas (−30%), pincel, Lucky Mining Helmet |
+| **Blocos e refino** | 7 blocos do subsolo + refino **5× Esfera P → 1× Esfera G** |
+| **Vender relíquias** | Esferas, Heart Scale, Star Piece, Relic Coin, Hard Stone, Damp Rock, Iron Ball e Fóssil Aleatório |
+
+**Não** vende donuts, itens de portal, teleporte para o subsolo, Tinkhammer nem Tumblestone. Fósseis na parede do subsolo: só o aleatório, e bem raro. Detalhes em [Subsolo de Sinnoh](../cobblesafari/subsolo-sinnoh.md) e [Fósseis](../cobblemon-and-guias/fosseis.md).
 
 <figure><img src="../.gitbook/assets/npc/ruan.png" alt="Banca do arqueólogo Ruan"><figcaption>Ruan — compra e venda de fósseis</figcaption></figure>
 

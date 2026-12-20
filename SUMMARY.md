@@ -29,6 +29,14 @@
 * [🪙 Moedas e Economia](cobblemon-and-guias/moedaseconomia.md)
 * [🤝 NPCs e Reputação](npc/reputacao.md)
 
+## CobbleSafari
+
+* [🦁 CobbleSafari no Sitrus](cobblesafari/README.md)
+* [🎡 Dimensão Safari](cobblesafari/safari.md)
+* [🌀 Portais de Hoopa e Ultra Espaço](cobblesafari/portais.md)
+* [⛏️ Subsolo de Sinnoh](cobblesafari/subsolo-sinnoh.md)
+* [🫐 Hyper Berries](cobblesafari/hyper-berries.md)
+
 ## Mecânicas Avançadas
 
 * [📊 IVs, EVs & Naturezas](mecanicas-avancadas/ev-iv-naturezas.md)
