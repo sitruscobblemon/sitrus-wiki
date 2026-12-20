@@ -106,6 +106,10 @@ Quanto maior o IV, melhor o desempenho daquele status.
 * Método mais consistente para Pokémon competitivos.
 * Veja o guia de [Reprodução & Ovos](../cobblemon-and-guias/breeding-reproducao.md).
 
+#### Hyper Berries (Sitrus)
+
+Cada Hyper Berry de um IV dá **+1** naquele IV. A **Hyper Starf** dá **+1 nos 6 IVs**. Drop é baixo. Detalhes em [Hyper Berries](../cobblesafari/hyper-berries.md).
+
 #### Doces de IV
 
 * Cada doce possui um efeito específico.

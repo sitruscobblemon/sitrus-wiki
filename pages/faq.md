@@ -64,6 +64,10 @@ Venda Pokémon pelo STS ou pratique breeding e venda no GTS. Veja também o guia
 
 ## ⚔️ Eventos e Atividades no servidor
 
+### O que é o CobbleSafari no Sitrus?
+
+Safari, Portais de Hoopa, Subsolo de Sinnoh e Ultra Espaço, com regras próprias (Hyper Berry +1 IV, fóssil aleatório, Ultra Warp Ride nerfado). **Sem NPCs trocadores.** Lojas: Lily, Ansha e Ruan. Guia: [CobbleSafari no Sitrus](cobblesafari/README.md).
+
 ### O que é reputação com NPCs?
 
 Cada NPC (Mel, Lily, Ansha, Ruan) tem reputação própria. Subir reputação dá **recompensas**, **desconto** na loja daquele NPC e **libera mais itens**. Detalhes em [NPCs e Reputação](npc/reputacao.md).
