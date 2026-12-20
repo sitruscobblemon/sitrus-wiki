@@ -64,6 +64,10 @@ Venda Pokémon pelo STS ou pratique breeding e venda no GTS. Veja também o guia
 
 ## ⚔️ Eventos e Atividades no servidor
 
+### O que é reputação com NPCs?
+
+Cada NPC (Mel, Lily, Ansha, Ruan) tem reputação própria. Subir reputação dá **recompensas**, **desconto** na loja daquele NPC e **libera mais itens**. Detalhes em [NPCs e Reputação](../npc/reputacao.md).
+
 ### O que é a Árvore de Batalha?
 
 Desafio de **20 andares**. Uma vez por dia você sobe andar por andar contra NPCs e ganha **Fragmentos**, que troca na Loja da Árvore (lendários e skins). O ranking mostra o Top 10 de vitórias vs NPC (`/ranking`). Detalhes em [Árvore de Batalha](../cobblemon-and-guias/arvore-de-batalha.md).

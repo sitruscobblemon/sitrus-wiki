@@ -2,6 +2,8 @@
 
 {% hint style="info" %}
 Diferente de Pokémon comuns que surgem nos campos, os Pokémon fósseis devem ser escavados em blocos de cascalho suspeito (\*Suspicious Gravel/Sand\*) nas profundezas do mundo e revividos em laboratório!
+
+No spawn, o arqueólogo **Ruan** compra e vende fósseis (escavações dos **Ultra Portais**). A loja dele usa [reputação](npc/reputacao.md).
 {% endhint %}
 
 ## ⛏️ Como Encontrar Fósseis

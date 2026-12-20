@@ -27,6 +27,7 @@
 * [📡 PokéNav & PokeFinder](cobblemon-and-guias/guiadepoknavepokefinder.md)
 * [🛡️ Guia de Claim](cobblemon-and-guias/guiadeclaim.md)
 * [🪙 Moedas e Economia](cobblemon-and-guias/moedaseconomia.md)
+* [🤝 NPCs e Reputação](npc/reputacao.md)
 
 ## Mecânicas Avançadas
 
