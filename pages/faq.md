@@ -64,6 +64,10 @@ Venda Pokémon pelo STS ou pratique breeding e venda no GTS. Veja também o guia
 
 ## ⚔️ Eventos e Atividades no servidor
 
+### O que é a Árvore de Batalha?
+
+Desafio de **20 andares**. Uma vez por dia você sobe andar por andar contra NPCs e ganha **Fragmentos**, que troca na Loja da Árvore (lendários e skins). O ranking mostra o Top 10 de vitórias vs NPC (`/ranking`). Detalhes em [Árvore de Batalha](arvore-de-batalha.md).
+
 ### O que são Raids Globais?
 
 Evento cooperativo na **Ilha do Coliseu**: você e outros jogadores batalham juntos contra o **chefe da raid**. Horários de **4 em 4 horas** (`00, 04, 08, 12, 16, 20`). Toda **terça** e **quinta** às **20:30** tem Raid Global de **lendários**. A recompensa é **Moedas dos Exploradores**, conforme a **colocação**. Detalhes em [Raids](raids.md).

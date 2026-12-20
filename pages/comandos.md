@@ -39,5 +39,6 @@ A tecla do **sumário é `M`**, não `B`. No celular, reatribua `M` nas teclas d
 | `/tpahere <jogador>` | Pede para o outro jogador vir até você. |
 | `/flan menu` | Abre o menu da Flan (use **dentro** da sua claim). |
 | `/raidglobal` | Abre o menu da [Raid Global](raids.md). |
+| `/ranking` | Abre o ranking da [Árvore de Batalha](arvore-de-batalha.md). |
 | `/gts` | Abre o Global Trade Station. |
 | `/sts` | Abre o Server Trade Station. |

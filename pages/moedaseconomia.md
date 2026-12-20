@@ -56,7 +56,9 @@ Esta moeda pode ser negociada através da compra no Gerente do Banco, que se loc
 
 ## Fragmentos
 
-Disponíveis após a atualização da 1.8.
+**Fragmentos** são a moeda da **Árvore de Batalha**. Você os ganha ao subir os **20 andares** derrotando NPCs (um desafio por dia) e troca na **Loja da Árvore** por vários itens — de **lendários** a **skins** do servidor.
+
+Detalhes em [Árvore de Batalha](arvore-de-batalha.md).
 
 ## Economia
 
@@ -84,4 +86,4 @@ A moeda dos exploradores pode ser facilmente obtida através das missões repeti
 
 ### Fragmentos
 
-Será adicionado na atualização 1.8.
+O jeito de obter é a [Árvore de Batalha](arvore-de-batalha.md): entre no dia, suba o máximo de andares que o time aguentar e gaste os Fragmentos na Loja da Árvore.

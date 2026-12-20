@@ -22,6 +22,7 @@
 * [🔴 Pokébolas & Crafting](cobblemon-and-guias/pokebolas-crafting.md)
 * [⚙️ Máquinas & Blocos](cobblemon-and-guias/maquinas-blocos.md)
 * [⚔️ Raids](cobblemon-and-guias/raids.md)
+* [🌳 Árvore de Batalha](cobblemon-and-guias/arvore-de-batalha.md)
 * [📄 Missões](cobblemon-and-guias/missoes.md)
 * [📡 PokéNav & PokeFinder](cobblemon-and-guias/guiadepoknavepokefinder.md)
 * [🛡️ Guia de Claim](cobblemon-and-guias/guiadeclaim.md)
